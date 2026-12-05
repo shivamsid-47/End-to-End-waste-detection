@@ -17,7 +17,7 @@ Implementation video: https://youtu.be/cr17R0fyVXc?si=DXGcm90BoeZwgCU5
 Clone the repository
 
 ```bash
-https://github.com/entbappy/End-to-end-waste-detection
+https://github.com/shivamsid-47/End-to-End-waste-detection
 ```
 ### STEP 01- Create a conda environment after opening the repository
 
